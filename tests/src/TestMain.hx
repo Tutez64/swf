@@ -14,6 +14,7 @@ class TestMain extends Sprite
 		runner.addCase(new tests.AnimateTimelineTest());
 		runner.addCase(new tests.ShapesTest());
 		runner.addCase(new tests.AnimateLibraryLoadTest());
+		runner.addCase(new tests.ScalingGridTest());
 
 		Report.create(runner);
 
